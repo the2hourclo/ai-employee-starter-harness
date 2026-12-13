@@ -25,13 +25,18 @@ Everything inside this folder is plain markdown and one small check script. You 
 
 ## Quick Start (3 Minutes · Zero Coding)
 
-### 1. Download & open this folder in Claude Code
-- Click the green **Code** button at the top of this page -> **Download ZIP** and unzip it (or run `git clone https://github.com/the2hourclo/ai-employee-starter-harness.git`).
-- Open the **Claude Desktop app** (Mac or Windows).
-- Click the **Code** tab at the top.
-- Select the `ai-employee-starter-harness` folder.
+### 1. Clone this folder with Claude Code
+1. Create a new empty folder on your computer (for example `my-ai-employee`).
+2. Open the **Claude Desktop app** (Mac or Windows), click the **Code** tab at the top, and select that empty folder.
+3. Paste this prompt into Claude Code:
 
-*(Requires [Node.js](https://nodejs.org) installed for the check script and `/trace` viewer.)*
+```text
+Clone https://github.com/the2hourclo/ai-employee-starter-harness.git directly into this folder (not a subfolder).
+```
+
+4. Once Claude finishes cloning, **start a new chat** in that same folder so Claude Code loads the `/trace` command and live hooks from `.claude/settings.json`.
+
+*(Prefer manual download? Click the green **Code** button above -> **Download ZIP**, unzip it, and open the unzipped folder in Claude Desktop's **Code** tab. Requires [Node.js](https://nodejs.org) installed for the check script and `/trace` viewer.)*
 
 ### 2. Turn on the Live Trace Viewer
 In Claude Code, type:
