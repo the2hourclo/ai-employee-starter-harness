@@ -1,0 +1,20 @@
+# Keep secrets and local runtime files out of git
+.env
+.env.*
+.mcp.json
+.claude/settings.local.json
+
+# Agent Trace live session files (generated when you run /trace)
+.claude/tools/agent-trace/trace.jsonl
+.claude/tools/agent-trace/.start
+.claude/tools/agent-trace/.session
+.claude/tools/agent-trace/.server.json
+
+# Generated drafts
+outputs/*.md
+outputs/*.txt
+!outputs/.gitkeep
+
+# OS files
+.DS_Store
+Thumbs.db
